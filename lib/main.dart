@@ -8,6 +8,7 @@ import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'sounds.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Constants, palette & helpers
@@ -75,13 +76,13 @@ class Fx {
   static void tap() {
     if (!on) return;
     HapticFeedback.selectionClick();
-    SystemSound.play(SystemSoundType.click);
+    ArcadeAudio.tap();
   }
 
   static void place() {
     if (!on) return;
     HapticFeedback.lightImpact();
-    SystemSound.play(SystemSoundType.click);
+    ArcadeAudio.place();
   }
 
   static void clear(int lines) {
@@ -91,12 +92,13 @@ class Fx {
     } else {
       HapticFeedback.mediumImpact();
     }
-    SystemSound.play(SystemSoundType.click);
+    ArcadeAudio.clear(lines);
   }
 
   static void over() {
     if (!on) return;
     HapticFeedback.heavyImpact();
+    ArcadeAudio.over();
   }
 }
 
