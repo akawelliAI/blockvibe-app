@@ -8,5 +8,11 @@ dependencies:
   flutter:
     sdk: flutter
   audioplayers: ^6.1.0
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "image_1b3536a0.jpeg"
 flutter:
   uses-material-design: true
